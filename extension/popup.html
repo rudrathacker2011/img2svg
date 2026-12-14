@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Image to SVG</title>
+  <style>
+    body {
+      width: 320px;
+      padding: 12px;
+      font-family: Arial, sans-serif;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 7px 12px;
+    }
+
+    #preview {
+      min-height: 100px;
+      margin-top: 12px;
+      border: 1px solid #ccc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #preview img {
+      max-width: 100%;
+      max-height: 180px;
+    }
+
+    #status {
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h3>Image to SVG</h3>
+
+  <input id="fileInput" type="file" accept="image/png,image/jpeg,image/webp">
+  <br>
+  <button id="convertBtn">Convert to SVG</button>
+
+  <div id="preview">Preview will appear here</div>
+  <p id="status"></p>
+  <a id="downloadLink" style="display: none;">Download SVG</a>
+
+  <script src="popup.js"></script>
+</body>
+</html>

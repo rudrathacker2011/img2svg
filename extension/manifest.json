@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Image to SVG",
+  "version": "0.1.0",
+  "description": "Trace logos and icons into SVG using a local Python service.",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "host_permissions": [
+    "http://127.0.0.1/*"
+  ]
+}
