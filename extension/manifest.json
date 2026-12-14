@@ -6,8 +6,7 @@
   "action": {
     "default_popup": "popup.html"
   },
-  "host_permissions": [
-    "http://127.0.0.1/*",
+  "host_permissions": [   
     "https://img2svg-7s1c.onrender.com/*"
   ]
 }
